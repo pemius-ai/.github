@@ -1,4 +1,4 @@
-# Pemius — Unified AI API Aggregator
+# Pemius - Unified AI API Aggregator
 
 **[pemius.com](https://pemius.com)** is an international AI API aggregator providing a single OpenAI-compatible endpoint and API key for leading models (GPT, Claude, Gemini, and multimodal models) with RUB billing support.
 
@@ -13,7 +13,7 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key="YOUR_PEMIUS_API_KEY",
-    base_url="[https://pemius.com/v1](https://pemius.com/v1)",
+    base_url="https://pemius.com/v1",
 )
 
 resp = client.chat.completions.create(

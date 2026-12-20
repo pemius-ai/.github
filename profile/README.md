@@ -1,4 +1,4 @@
-# Pemius - Unified AI API Aggregator
+# Pemius — Unified AI API Aggregator
 
 **[pemius.com](https://pemius.com)** is an international AI API aggregator providing a single OpenAI-compatible endpoint and API key for leading models (GPT, Claude, Gemini, and multimodal models) with RUB billing support.
 

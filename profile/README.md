@@ -9,9 +9,7 @@
 - **Russian cards, SBP, YuMoney and SberPay**; crypto via Trybit when enabled; international cards are coming soon
 
 ## Repositories
-- [pemius](https://github.com/pemius-ai/pemius) — website and API gateway source (Next.js, TypeScript, SQLite)
 - [pemius-models](https://github.com/pemius-ai/pemius-models) — public model catalog and pricing
-- [examples](https://github.com/pemius-ai/pemius/tree/main/examples) — OpenAI-compatible examples
 - [.github](https://github.com/pemius-ai/.github) — this profile
 
 ## Quick Start (Python)
